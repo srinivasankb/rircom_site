@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Wings — RIRCOM</title>
+    <meta name="description"
+        content="Explore RIRCOM's five specialized wings: Training, Public Awareness, Technical Development, Disaster Communication, and Home Guard.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <img src="assets/rircom_logo.png" alt="RIRCOM Logo" class="nav-logo-img">
+                <span class="nav-name">RIRCOM</span>
+                <span class="callsign-pill">VU2IRD</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wings.html" class="active">Our Wings</a></li>
+                <li><a href="activities.html">Activities &amp; Membership</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" id="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="page-hero-inner">
+            <p class="eyebrow">
+                <svg class="eyebrow-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                Organizational Structure
+            </p>
+            <h1>Our Specialized Wings</h1>
+            <p>RIRCOM operates through five distinct wings, each dedicated to a specific pillar of amateur radio
+                excellence and community service.</p>
+        </div>
+    </div>
+
+    <!-- PHILOSOPHY STRIP (Inspired by NIAR/MARS objectives) -->
+    <div class="section-container" style="padding-bottom: 0;">
+        <div class="info-card fade-up"
+            style="background: var(--bg-2); border-color: var(--blue-light); border-style: dashed;">
+            <div style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="font-size: 1.5rem; margin-bottom: 1rem; color: #fff;">Commitment to Service</h2>
+                    <p style="margin-bottom: 0;">Our wings are not just departments; they are the functional units that
+                        allow us to respond to any communication challenge — whether it's mentoring a new student or
+                        deploying to a disaster site within hours.</p>
+                </div>
+                <div style="display: flex; gap: 1rem;">
+                    <div class="stat-cell" style="border: none; padding: 0;">
+                        <div class="stat-num" style="font-size: 1.5rem;">5</div>
+                        <div class="stat-desc" style="font-size: 0.6rem;">Active Wings</div>
+                    </div>
+                    <div class="stat-cell" style="border: none; padding: 0; margin-left: 2rem;">
+                        <div class="stat-num" style="font-size: 1.5rem;">1993</div>
+                        <div class="stat-desc" style="font-size: 0.6rem;">Operational Since</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WINGS GRID -->
+    <div class="wings-grid">
+
+        <!-- A. Training & Publishing -->
+        <div class="wing-card fade-up">
+            <div class="wing-icon-box">
+                <svg viewBox="0 0 24 24">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+            </div>
+            <div class="wing-title">Training &amp; Publishing Wing</div>
+            <p class="wing-desc">Dedicated to mentoring the next generation of Hams and providing top-tier study
+                resources.</p>
+            <ul class="wing-list">
+                <li><strong>ASOC Guidance:</strong> Expert help with online registration and exam preparation.</li>
+                <li><strong>Publications:</strong> Producing India's premier Callbooks, training packs, and E-Magazines.
+                </li>
+            </ul>
+        </div>
+
+        <!-- B. Public Awareness -->
+        <div class="wing-card fade-up">
+            <div class="wing-icon-box">
+                <svg viewBox="0 0 24 24">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+            </div>
+            <div class="wing-title">Public Awareness Wing</div>
+            <p class="wing-desc">Promoting the science and utility of amateur radio to educational institutions and the
+                public.</p>
+            <ul class="wing-list">
+                <li><strong>Seminars:</strong> Organizing talks in schools, colleges, and NGOs.</li>
+                <li><strong>Live Demos:</strong> Demonstrating real-time long-distance and satellite communication.</li>
+            </ul>
+        </div>
+
+        <!-- C. Technical Development -->
+        <div class="wing-card fade-up">
+            <div class="wing-icon-box">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                </svg>
+            </div>
+            <div class="wing-title">Technical Development Wing</div>
+            <p class="wing-desc">The engineering heart of the club, focusing on equipment building and troubleshooting.
+            </p>
+            <ul class="wing-list">
+                <li><strong>Homebrewing:</strong> Workshops for building antennas, tuners, and transceivers.</li>
+                <li><strong>Service:</strong> Providing technical support for members' radio equipment.</li>
+            </ul>
+        </div>
+
+        <!-- D. Disaster & Emergency -->
+        <div class="wing-card fade-up">
+            <div class="wing-icon-box">
+                <svg viewBox="0 0 24 24">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+            </div>
+            <div class="wing-title">Disaster &amp; Emergency Wing</div>
+            <p class="wing-desc">Providing a communication lifeline when all other modern networks fail during
+                catastrophes.</p>
+            <ul class="wing-list">
+                <li><strong>Second Line Comm:</strong> Establishing HF/VHF links during floods, cyclones, and tsunamis.
+                </li>
+                <li><strong>Liaison:</strong> Working with government agencies and NGOs for rescue operations.</li>
+            </ul>
+        </div>
+
+        <!-- E. Home Guard -->
+        <div class="wing-card fade-up">
+            <div class="wing-icon-box">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+            </div>
+            <div class="wing-title">Home Guard &amp; Crowd Wing</div>
+            <p class="wing-desc">Assisting civic authorities in large-scale events and public management.</p>
+            <ul class="wing-list">
+                <li><strong>Crowd Management:</strong> Supporting police during festivals and large gatherings.</li>
+                <li><strong>Civic Support:</strong> Offering wireless communication support for public safety.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="footer-brand">
+                    <img src="assets/rircom_logo.png" alt="RIRCOM">
+                    <span class="footer-brand-name">RIRCOM</span>
+                </div>
+                <p class="footer-tagline">Rajapalayam International Radio Communicators Club — connecting communities
+                    through amateur radio since 1993.</p>
+                <div class="footer-callsign">Call-Sign: <strong>VU2IRD</strong> &nbsp;·&nbsp; License: 26611</div>
+            </div>
+            <div class="footer-col">
+                <h5>Navigate</h5>
+                <a href="index.html">Home</a>
+                <a href="wings.html">Our Wings</a>
+                <a href="activities.html">Activities</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h5>Our Wings</h5>
+                <a href="wings.html">Training &amp; Publishing</a>
+                <a href="wings.html">Public Awareness</a>
+                <a href="wings.html">Technical Development</a>
+                <a href="wings.html">Disaster &amp; Emergency</a>
+                <a href="wings.html">Home Guard</a>
+            </div>
+            <div class="footer-col">
+                <h5>Contact</h5>
+                <p>186, Dharmapuram Pappu Raja Street, Rajapalayam, TN – 626117</p>
+                <p>+91-9600297002</p>
+                <p>ircomrajapalayam@gmail.com</p>
+                <a href="https://www.vuham.com" target="_blank" rel="noopener">www.vuham.com</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="yr"></span> RIRCOM. All rights reserved.</p>
+            <p>Rajapalayam, Tamil Nadu, India</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
